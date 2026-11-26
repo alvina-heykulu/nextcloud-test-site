@@ -1,0 +1,34 @@
+{
+  "name": "nextcloud-playground",
+  "private": true,
+  "license": "AGPL-3.0-or-later",
+  "type": "module",
+  "scripts": {
+    "prepare-runtime": "node ./scripts/prepare-runtime.mjs",
+    "build:version": "node ./scripts/write-build-version.mjs",
+    "sync-browser-deps": "node ./scripts/sync-browser-deps.mjs",
+    "build-worker": "node ./scripts/esbuild.worker.mjs",
+    "generate-og-image": "node ./scripts/generate-og-image.mjs",
+    "generate-screenshot": "node ./scripts/generate-screenshot.mjs",
+    "perf-compare": "node ./scripts/perf-compare.mjs",
+    "bundle": "./scripts/build-nextcloud-bundle.sh",
+    "test": "node --test tests/*.test.mjs",
+    "test:e2e": "playwright test"
+  },
+  "dependencies": {
+    "@php-wasm/fs-journal": "^3.1.65",
+    "@php-wasm/universal": "^3.1.65",
+    "@php-wasm/util": "^3.1.65",
+    "@php-wasm/web": "^3.1.65",
+    "fflate": "^0.8.3",
+    "zstddec": "^0.3.4"
+  },
+  "devDependencies": {
+    "@biomejs/biome": "^2.6.8",
+    "@php-wasm/node": "^3.1.61",
+    "@playwright/test": "^1.65.1",
+    "c8": "12.0.0",
+    "esbuild": "^0.28.2",
+    "happy-dom": "21.0.4"
+  }
+}

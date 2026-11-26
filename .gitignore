@@ -1,0 +1,26 @@
+node_modules/
+.playwright-mcp/
+.playwright/
+.cache/
+dist/
+site/
+playwright-report/
+test-results/
+.venv/
+vendor/
+.DS_Store
+assets/nextcloud/*
+!assets/nextcloud/.gitkeep
+assets/manifests/*
+!assets/manifests/.gitkeep
+.omc/
+outputs/
+
+# Generated build metadata (the deployment Build ID) — never committed.
+src/generated/
+assets/build-version.json
+
+# Classic Service Worker bundle built from sw.js (scripts/esbuild.worker.mjs).
+sw.bundle.js
+sw.bundle.js.map
+coverage/
