@@ -1,0 +1,13 @@
+/* Test-site copy: show only Nextcloud, no playground chrome. */
+.browser-toolbar,
+.side-panel {
+  display: none !important;
+}
+
+.workspace,
+.workspace.is-panel-collapsed {
+  grid-template-columns: minmax(0, 1fr) !important;
+  height: 100vh !important;
+  height: 100dvh !important;
+  margin-top: 0 !important;
+}

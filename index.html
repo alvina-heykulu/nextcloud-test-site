@@ -3,7 +3,7 @@
   <head>
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
-    <title>Nextcloud Playground</title>
+    <title>Nextcloud</title>
     <meta
       name="description"
       content="Run a full Nextcloud server in your browser for learning, testing, and prototyping — no server required."
@@ -37,6 +37,8 @@
     <link rel="icon" type="image/x-icon" href="./favicon.ico">
     <link rel="stylesheet" href="./src/styles/app.css">
     <link rel="stylesheet" href="./src/styles/blueprint-editor.css">
+    <link rel="stylesheet" href="./src/styles/test-site.css">
+    <meta name="robots" content="noindex, nofollow">
   </head>
   <body data-app="shell">
     <div class="shell">
@@ -101,7 +103,7 @@
 
       <div id="workspace" class="workspace is-panel-collapsed">
         <section class="viewport">
-          <iframe id="site-frame" title="Nextcloud Playground" loading="eager"></iframe>
+          <iframe id="site-frame" title="Nextcloud" loading="eager"></iframe>
         </section>
 
         <aside id="side-panel" class="side-panel is-collapsed" aria-label="Playground panel">
@@ -302,5 +304,6 @@
     </div>
 
     <script type="module" src="./src/shell/main.js"></script>
+    <script type="module" src="./src/shell/test-site-title.js"></script>
   </body>
 </html>
